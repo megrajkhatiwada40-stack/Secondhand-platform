@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 font-sans text-slate-900 antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-950;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-auth-pattern {
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(67, 189, 151, 0.18), transparent 35%),
+      radial-gradient(circle at 85% 75%, rgba(255, 157, 55, 0.14), transparent 40%);
+  }
+}
